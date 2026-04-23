@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>For Tabitha 💕</title>
+    <link href="https://fonts.googleapis.com/css2?family=Nunito:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;1,400;1,600&family=Dancing+Script:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Floating Hearts Background -->
+    <div id="hearts-container" aria-hidden="true"></div>
+
+    <!-- Confetti Canvas -->
+    <canvas id="confetti-canvas" aria-hidden="true"></canvas>
+
+    <!-- Music Toggle -->
+    <button class="music-toggle" id="musicToggle" title="Play soft music" aria-label="Toggle background music">
+        🔇
+    </button>
+
+    <!-- Main Content -->
+    <div class="main-content">
+
+        <!-- 1. Landing Page -->
+        <section class="landing visible" id="landing">
+            <div class="icon-row">💔</div>
+            <h1 class="fade-in-text">Tabitha, I'm Really Sorry</h1>
+            <h2 class="fade-in-text">I should have replied… and I regret it</h2>
+            <p class="fade-in-text" style="margin-top:18px;color:#8B7B90;font-size:0.95rem;">This is for you — from the heart 💕</p>
+        </section>
+
+        <!-- 2. Honest Apology Section -->
+        <section id="apology-section">
+            <h2 class="section-title">From My Heart to Yours</h2>
+            <p class="section-subtitle">Please read this… it's everything I want you to know</p>
+            <div id="typing-text"></div>
+        </section>
+
+        <!-- 3. You Matter to Me -->
+        <section id="matter-section">
+            <h2 class="section-title">You Matter to Me</h2>
+            <p class="section-subtitle">Here's why you're irreplaceable in my life</p>
+            <div class="cards-grid">
+                <div class="matter-card">
+                    <span class="card-icon">💛</span>
+                    <h4>You Always Check on Me</h4>
+                    <p>Even when I go quiet, you're there — and I never take that for granted.</p>
+                </div>
+                <div class="matter-card">
+                    <span class="card-icon">☀️</span>
+                    <h4>You Make My Day Better</h4>
+                    <p>Just seeing your name pop up brightens everything. Every single time.</p>
+                </div>
+                <div class="matter-card">
+                    <span class="card-icon">🤝</span>
+                    <h4>You're One of My Closest Friends</h4>
+                    <p>You're not just a friend. You're family to me — truly, deeply.</p>
+                </div>
+                <div class="matter-card">
+                    <span class="card-icon">🌷</span>
+                    <h4>Your Patience Is a Gift</h4>
+                    <p>You give grace when I don't deserve it. That says everything about your heart.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- 4. Memories / Good Moments -->
+        <section id="memories-section">
+            <h2 class="section-title">Moments I Cherish</h2>
+            <p class="section-subtitle">Times I should never take for granted</p>
+            <div class="gallery-grid">
+                <div class="gallery-item gallery-1" data-caption="Late-night talks that meant everything" data-emoji="🌙">
+                    🌙
+                    <span class="caption-overlay">Late-night talks</span>
+                </div>
+                <div class="gallery-item gallery-2" data-caption="Laughing until we couldn't breathe" data-emoji="😂">
+                    😂
+                    <span class="caption-overlay">Uncontrollable laughter</span>
+                </div>
+                <div class="gallery-item gallery-3" data-caption="Quiet moments of just being there" data-emoji="💫">
+                    💫
+                    <span class="caption-overlay">Quiet presence</span>
+                </div>
+                <div class="gallery-item gallery-4" data-caption="Your voice when I needed it most" data-emoji="🎧">
+                    🎧
+                    <span class="caption-overlay">Your voice</span>
+                </div>
+                <div class="gallery-item gallery-5" data-caption="The kindness you pour out so freely" data-emoji="💝">
+                    💝
+                    <span class="caption-overlay">Pure kindness</span>
+                </div>
+                <div class="gallery-item gallery-6" data-caption="Every single memory we've built" data-emoji="🌟">
+                    🌟
+                    <span class="caption-overlay">Every memory</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- 5. Fun & Happiness Section -->
+        <section id="fun-section">
+            <h2 class="section-title">Smile — You Deserve It</h2>
+            <p class="section-subtitle">A little joy, just for you</p>
+            <div class="fun-buttons">
+                <button class="btn-fun" id="btnSmile" aria-label="Click if you're smiling">😊 Click if you're smiling</button>
+                <button class="btn-fun" id="btnCompliment" aria-label="Get a compliment">💌 Get a Compliment</button>
+            </div>
+            <div id="smile-messages"></div>
+            <div id="compliment-display"></div>
+        </section>
+
+        <!-- 6. Forgiveness Section -->
+        <section id="forgiveness-section">
+            <h2 class="section-title">I Hope You Can Forgive Me</h2>
+            <p class="section-subtitle">No pressure. Just honesty.</p>
+            <div class="forgiveness-btn-wrap">
+                <button class="btn-forgive" id="btnForgive">Will You Forgive Me? 💕</button>
+            </div>
+            <div id="forgive-response"></div>
+        </section>
+
+        <!-- 7. Footer -->
+        <footer>
+            <p class="promise">I'll do better. I promise.</p>
+            <div class="footer-buttons">
+                <button class="btn-footer" id="btnReplay">🔄 Replay Animations</button>
+                <button class="btn-footer" id="btnScrollTop">⬆ Back to Top</button>
+                <button class="btn-footer" id="btnMusicFooter">🎵 Toggle Music</button>
+            </div>
+            <p style="margin-top:20px;font-size:0.85rem;color:#A090A0;">Made with all my heart — for Tabitha 💖</p>
+        </footer>
+    </div>
+
+    <!-- Lightbox Modal -->
+    <div id="lightbox" aria-hidden="true">
+        <div class="lb-content">
+            <span class="lb-emoji" id="lbEmoji">💫</span>
+            <p class="lb-caption" id="lbCaption">Moments I don't want to lose</p>
+            <p style="color:#8B7B90;font-size:0.9rem;">Times I should never take for granted</p>
+            <button class="lb-close" id="lbClose">Close ✨</button>
+        </div>
+    </div>
+
+    <!-- Special Message Popup Modal -->
+    <div id="special-modal" aria-hidden="true">
+        <div class="modal-card">
+            <span class="modal-emoji">💬</span>
+            <h3>Hey Tabitha…</h3>
+            <p>I really miss talking to you.<br>More than you know.</p>
+            <button class="modal-close" id="modalClose">Close with love 💕</button>
+        </div>
+    </div>
+
+    <script src="Tabitha.js"></script>
+</body>
+</html>
